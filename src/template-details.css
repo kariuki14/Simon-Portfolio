@@ -1,0 +1,99 @@
+/* Content slots follow the supplied Figma Make portfolio template. */
+.app-shell .section-inner,.app-shell .hero-inner{width:min(100% - 48px,1120px)}
+.app-shell .site-header{height:66px}
+.app-shell .nav-wrap{max-width:1120px}
+.app-shell .brand{gap:9px}
+.app-shell .brand-mark{font-size:23px;font-family:'DM Sans',Arial,sans-serif;font-weight:800;letter-spacing:-.08em;color:var(--ink)}
+.app-shell .brand-mark span{color:var(--accent)}
+.app-shell .brand-copy{display:block;color:var(--ink);font-size:13px;font-weight:600;letter-spacing:-.02em}
+.app-shell .nav-links>a:not(.nav-github){font-family:'DM Sans',Arial,sans-serif;font-size:12px}
+.app-shell .footer-mark{font-family:'DM Sans',Arial,sans-serif;font-size:12px;font-weight:700;letter-spacing:-.02em}
+.app-shell .header-actions{display:flex;align-items:center;gap:9px}
+.app-shell .menu-toggle{display:grid}
+.app-shell .hero{background:var(--surface)}
+.app-shell .hero-inner{min-height:670px;grid-template-columns:1fr 1fr;grid-template-rows:1fr auto;column-gap:38px;padding:45px 18px 32px}
+.app-shell .hero-photo-wrap{grid-column:2;grid-row:1;position:relative;display:grid;place-items:center;min-height:440px}
+.app-shell .hero-photo{position:relative;display:grid;place-items:center;width:min(88%,410px);aspect-ratio:1;border:8px solid var(--surface);border-radius:50%;background:radial-gradient(ellipse at 50% 25%,#f5f5f5,#e7e7e7 68%,#d8d8d8);box-shadow:0 12px 34px rgba(0,0,0,.11),0 0 0 1px var(--line);overflow:hidden}
+.app-shell.theme-dark .hero-photo{background:radial-gradient(ellipse at 50% 25%,#45454c,#2a2b32 72%,#202127)}
+.app-shell .hero-photo:before{content:'';position:absolute;left:50%;bottom:-4%;width:63%;height:50%;transform:translateX(-50%);border-radius:47% 47% 0 0;background:linear-gradient(145deg,#37383e,#202126)}
+.app-shell .hero-photo:after{content:'';position:absolute;left:50%;top:24%;width:27%;height:34%;transform:translateX(-50%);border-radius:45% 45% 48% 48%;background:linear-gradient(140deg,#c6a994,#a7836e);box-shadow:0 -9px 0 -1px #403b39}
+.app-shell .hero-photo>span{position:absolute;z-index:2;right:9%;top:9%;font-family:'Instrument Serif',serif;font-size:33px;color:var(--accent);opacity:.85}
+.app-shell .hero-photo-status{position:absolute;right:0;bottom:15%;z-index:2;display:flex;align-items:center;gap:9px;padding:13px 17px;border:1px solid var(--line);border-radius:13px;background:var(--surface-card);box-shadow:var(--shadow);color:var(--ink-soft);font-size:12px;font-weight:600}
+.app-shell .hero-photo-status .status-dot{width:9px;height:9px}
+.app-shell .hero-copy{grid-column:1;grid-row:1;padding:17px 0 23px;text-align:left}
+.app-shell .available-pill{display:inline-flex;align-items:center;gap:8px;padding:9px 13px;border:1px solid var(--line);border-radius:9px;background:var(--surface-alt);color:var(--ink-soft);font-size:11px;font-weight:600}
+.app-shell .available-pill .status-dot{width:8px;height:8px}
+.app-shell .hero h1{margin:24px 0 13px;font-size:clamp(38px,5vw,59px);line-height:1.08;letter-spacing:-.06em}
+.app-shell .hero-subtitle{max-width:450px;margin:0;color:var(--ink-soft);font-size:16px;line-height:1.7;font-weight:400;letter-spacing:0}
+.app-shell .hero-description{max-width:460px;margin:14px 0 0;color:var(--muted);font-size:13px;line-height:1.8}
+.app-shell .hero-actions{justify-content:flex-start;margin-top:21px}
+.app-shell .btn{min-height:42px;border-radius:8px;font-size:11px}
+.app-shell .hero-socials{display:flex;gap:10px;margin-top:19px}
+.app-shell .hero-socials a{display:grid;place-items:center;width:34px;height:34px;border:1px solid var(--line);border-radius:9px;background:var(--surface-card);color:var(--ink-soft);transition:border-color .2s,color .2s,transform .2s}
+.app-shell .hero-socials a:hover{transform:translateY(-2px);border-color:var(--accent);color:var(--accent)}
+.app-shell .hero-stats{display:flex;align-items:stretch;gap:0;margin-top:25px;padding-top:19px;border-top:1px solid var(--line)}
+.app-shell .hero-stats>div{display:flex;min-width:0;flex:1;flex-direction:column;gap:5px;padding:0 15px;border-left:1px solid var(--line)}
+.app-shell .hero-stats>div:first-child{padding-left:0;border-left:0}
+.app-shell .hero-stats strong{display:flex;align-items:center;min-height:26px;color:var(--ink);font-size:21px;font-weight:700;letter-spacing:-.04em}
+.app-shell .hero-stats strong svg{color:var(--accent)}
+.app-shell .hero-stats span{color:var(--muted);font-size:9px;line-height:1.4}
+.app-shell .scroll-indicator{grid-row:2;margin-top:4px;text-transform:none;letter-spacing:0;font-size:10px}
+.app-shell .about-section,.app-shell .experience-section,.app-shell .work-section,.app-shell .contact-section{padding:58px 0 66px}
+.app-shell .about-section{background:var(--surface-alt)}
+.app-shell .section-heading{max-width:650px;margin:0 auto 28px;text-align:center}
+.app-shell .section-kicker{color:var(--accent);font-size:10px;font-weight:700;letter-spacing:.11em}
+.app-shell .section-heading h2{margin:9px 0;color:var(--ink);font-size:clamp(29px,4vw,39px);font-weight:700;letter-spacing:-.045em;line-height:1.15}
+.app-shell .section-heading p{max-width:610px;margin:0 auto;color:var(--ink-soft);font-size:13px;line-height:1.8}
+.app-shell .skill-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.app-shell .skill-card{min-height:163px;padding:18px;border:1px solid var(--line);border-radius:12px;background:var(--surface-card);box-shadow:0 3px 14px rgba(20,20,38,.035);transition:transform .2s,border-color .2s,box-shadow .2s}
+.app-shell .skill-card:hover{transform:translateY(-2px);border-color:color-mix(in srgb,var(--accent) 38%,var(--line));box-shadow:var(--shadow)}
+.app-shell .skill-card-icon{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--accent-soft);color:var(--accent)}
+.app-shell .skill-card h3{margin:13px 0 10px;color:var(--ink);font-size:13px;font-weight:700}
+.app-shell .skill-list{display:flex;flex-wrap:wrap;gap:6px}
+.app-shell .skill-list span,.app-shell .experience-tags span{padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:var(--surface-alt);color:var(--ink-soft);font-size:9px}
+.app-shell .experience-section{background:var(--surface)}
+.app-shell .experience-list{display:grid;gap:13px;max-width:920px;margin:0 auto}
+.app-shell .experience-card,.app-shell .education-card{display:grid;grid-template-columns:48px minmax(0,1fr) 22px;align-items:start;gap:15px;padding:19px;border:1px solid var(--line);border-radius:12px;background:var(--surface-card);box-shadow:0 3px 14px rgba(20,20,38,.035)}
+.app-shell .experience-icon{display:grid;place-items:center;width:42px;height:42px;border-radius:11px;background:var(--accent-soft);color:var(--accent)}
+.app-shell .experience-period{color:var(--accent);font-size:9px;font-weight:700;letter-spacing:.08em}
+.app-shell .experience-detail h3,.app-shell .education-card h3{margin:6px 0 5px;color:var(--ink);font-size:16px;font-weight:700;letter-spacing:-.02em}
+.app-shell .experience-meta{display:flex;flex-wrap:wrap;gap:6px 15px;color:var(--muted);font-size:10px}
+.app-shell .experience-meta strong{color:var(--ink-soft);font-weight:600}
+.app-shell .experience-detail>p,.app-shell .education-card p{margin:9px 0 10px;color:var(--ink-soft);font-size:11px;line-height:1.75}
+.app-shell .experience-tags{display:flex;flex-wrap:wrap;gap:6px}
+.app-shell .experience-tags span{font-size:8px}
+.app-shell .experience-arrow{margin-top:2px;color:var(--muted)}
+.app-shell .education-card{grid-template-columns:48px minmax(0,1fr);max-width:920px;margin:14px auto 0}
+.app-shell .education-card p{margin-bottom:0}
+.app-shell .work-section{background:var(--surface-alt)}
+.app-shell .project-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+.app-shell .project-card{border-radius:12px}
+.app-shell .project-visual{height:175px}
+.app-shell .project-info{padding:15px}
+.app-shell .project-title-row h3{font-size:16px}
+.app-shell .project-info>p{min-height:65px;font-size:10px}
+.app-shell .project-links{gap:12px}
+.app-shell .project-links>a{font-size:8px}
+.app-shell .contact-section{background:var(--surface)}
+.app-shell .contact-layout{grid-template-columns:.82fr 1.18fr;align-items:start;gap:36px;max-width:960px;margin:0 auto;padding:10px 0 0}
+.app-shell .contact-details{display:grid;gap:11px}
+.app-shell .contact-detail{display:flex;align-items:center;gap:12px;padding:13px;border:1px solid var(--line);border-radius:10px;background:var(--surface-card);color:var(--ink-soft);transition:border-color .2s}
+a.contact-detail:hover{border-color:var(--accent)}
+.app-shell .contact-detail>span:nth-child(2){display:flex;min-width:0;flex:1;flex-direction:column;gap:4px}
+.app-shell .contact-detail small{color:var(--muted);font-size:9px}
+.app-shell .contact-detail strong{overflow-wrap:anywhere;color:var(--ink);font-size:11px;font-weight:600}
+.app-shell .contact-detail>svg:last-child{color:var(--accent)}
+.app-shell .contact-detail-icon{display:grid;place-items:center;width:37px;height:37px;flex:none;border-radius:10px;background:var(--accent-soft);color:var(--accent)}
+.app-shell .contact-download{gap:8px;margin-top:7px;padding:16px;border-top:1px solid var(--line)}
+.app-shell .contact-download>a{font-size:11px}
+.app-shell .contact-form{padding:20px;border-radius:12px}
+.app-shell .form-heading{margin-bottom:14px}
+.app-shell .form-heading h3{font-size:19px}
+.app-shell .contact-form label{font-size:8px}
+.app-shell .contact-form input,.app-shell .contact-form textarea{padding:11px;font-size:11px}
+.app-shell .contact-form textarea{min-height:88px}
+.app-shell .site-footer{margin-top:28px}
+.app-shell .footer-mark{font-family:'DM Sans',Arial,sans-serif;font-size:12px;font-weight:700;letter-spacing:-.02em}
+@media(max-width:800px){.app-shell .section-inner,.app-shell .hero-inner{width:min(100% - 40px,680px)}.app-shell .hero-inner{column-gap:20px}.app-shell .project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.app-shell .contact-layout{gap:20px}}
+@media(max-width:560px){.app-shell .site-header{height:62px}.app-shell .nav-wrap{padding:0 18px}.app-shell .brand-mark{font-size:21px}.app-shell .brand-copy{font-size:12px}.app-shell .nav-links{top:61px}.app-shell .hero-inner{width:calc(100% - 38px);min-height:0;grid-template-columns:1fr;grid-template-rows:auto auto auto;gap:0;padding:9px 0 22px}.app-shell .hero-photo-wrap{grid-column:1;grid-row:1;min-height:0;height:min(91vw,340px);margin:0 auto;width:100%}.app-shell .hero-photo{width:min(84vw,310px);border-width:7px}.app-shell .hero-photo-status{right:0;bottom:8%;padding:11px 13px;font-size:10px}.app-shell .hero-copy{grid-column:1;grid-row:2;padding:7px 0 10px;text-align:center}.app-shell .available-pill{margin:0 auto;font-size:10px}.app-shell .hero h1{margin:19px auto 13px;max-width:380px;font-size:clamp(35px,9.4vw,46px);line-height:1.12}.app-shell .hero-subtitle{margin:0 auto;max-width:400px;font-size:14px;line-height:1.65}.app-shell .hero-description{margin:12px auto 0;font-size:11px}.app-shell .hero-actions{justify-content:center;gap:8px;margin-top:17px}.app-shell .btn{min-height:40px;padding:0 12px;font-size:9px}.app-shell .hero-socials{justify-content:center;margin-top:14px}.app-shell .hero-stats{margin-top:18px;padding-top:14px}.app-shell .hero-stats>div{padding:0 9px}.app-shell .hero-stats strong{min-height:23px;font-size:18px}.app-shell .hero-stats span{font-size:8px}.app-shell .scroll-indicator{grid-column:1;grid-row:3;margin-top:15px}.app-shell .about-section,.app-shell .experience-section,.app-shell .work-section,.app-shell .contact-section{padding:38px 0 43px}.app-shell .section-heading{margin-bottom:21px}.app-shell .section-heading h2{font-size:29px}.app-shell .section-heading p{font-size:11px}.app-shell .skill-grid{grid-template-columns:1fr;gap:10px}.app-shell .skill-card{min-height:0;padding:14px;border-radius:10px}.app-shell .skill-card h3{margin:10px 0 8px;font-size:12px}.app-shell .experience-list{gap:10px}.app-shell .experience-card,.app-shell .education-card{grid-template-columns:38px minmax(0,1fr) 14px;gap:10px;padding:13px;border-radius:10px}.app-shell .experience-icon{width:35px;height:35px;border-radius:9px}.app-shell .experience-icon svg{width:17px}.app-shell .experience-period{font-size:8px}.app-shell .experience-detail h3,.app-shell .education-card h3{font-size:13px}.app-shell .experience-meta{font-size:9px;gap:4px 9px}.app-shell .experience-detail>p,.app-shell .education-card p{font-size:10px}.app-shell .experience-tags span{font-size:8px}.app-shell .education-card{grid-template-columns:38px minmax(0,1fr);margin-top:10px}.app-shell .project-grid{grid-template-columns:1fr;gap:11px}.app-shell .project-visual{height:205px}.app-shell .project-info{padding:14px}.app-shell .project-info>p{min-height:0;font-size:10px}.app-shell .contact-layout{grid-template-columns:1fr;gap:18px;padding-top:2px}.app-shell .contact-detail{padding:11px}.app-shell .contact-detail strong{font-size:10px}.app-shell .contact-form{padding:16px}.app-shell .form-submit-row>span{max-width:135px;font-size:8px;line-height:1.45}.app-shell .form-submit-row .btn{font-size:8px}.app-shell .site-footer{height:auto;min-height:58px;margin-top:20px;gap:8px}.app-shell .site-footer>span{max-width:155px;font-size:7px}.app-shell .back-top{font-size:7px}}
+@media(min-width:561px){.app-shell .menu-toggle{display:none}}
