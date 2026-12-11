@@ -1,0 +1,77 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 4038 >>
+stream
+q 0.07 0.10 0.18 rg 0 710 595 132 re f Q
+q 0.18 0.78 0.58 rg 48 704 52 4 re f Q
+q 1 1 1 rg BT /F2 28 Tf 1 0 0 1 48 796 Tm (Simon Wanjira) Tj ET Q
+q 0.74 0.91 0.86 rg BT /F1 12 Tf 1 0 0 1 48 770 Tm (FULL-STACK & SYSTEMS ENGINEER) Tj ET Q
+q 0.94 0.96 0.98 rg BT /F1 9 Tf 1 0 0 1 48 744 Tm (Nairobi, Kenya  |  +254794444301  |  wanjirasimon9@gmail.com) Tj ET Q
+q 0.94 0.96 0.98 rg BT /F1 9 Tf 1 0 0 1 48 728 Tm (github.com/kariuki14  |  linkedin.com/in/simon-wanjira) Tj ET Q
+q 0.07 0.42 0.34 rg BT /F2 11 Tf 1 0 0 1 48 685 Tm (PROFESSIONAL SUMMARY) Tj ET Q
+q 0.82 0.86 0.88 RG 0.7 w 48 678 m 547 678 l S Q
+q 0.12 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 48 666 Tm (Computer Science undergraduate and full-stack / systems engineer building backend APIs, scalable digital products,) Tj ET Q
+q 0.12 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 48 652 Tm (compliance tools, and network infrastructure. Focused on reliable services and practical software for real-world needs.) Tj ET Q
+q 0.07 0.42 0.34 rg BT /F2 11 Tf 1 0 0 1 48 625 Tm (TECHNICAL SKILLS) Tj ET Q
+q 0.82 0.86 0.88 RG 0.7 w 48 618 m 547 618 l S Q
+q 0.16 0.20 0.28 rg BT /F2 9 Tf 1 0 0 1 48 606 Tm (Languages) Tj ET Q
+q 0.12 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 130 606 Tm (Python, JavaScript, SQL) Tj ET Q
+q 0.16 0.20 0.28 rg BT /F2 9 Tf 1 0 0 1 48 591 Tm (Backend & data) Tj ET Q
+q 0.12 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 130 591 Tm (FastAPI, Flask, REST APIs, PostgreSQL, SQLite, SQLAlchemy, Alembic) Tj ET Q
+q 0.16 0.20 0.28 rg BT /F2 9 Tf 1 0 0 1 48 576 Tm (Frontend) Tj ET Q
+q 0.12 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 130 576 Tm (React, Vite, Tailwind CSS, HTML5, CSS3) Tj ET Q
+q 0.16 0.20 0.28 rg BT /F2 9 Tf 1 0 0 1 48 561 Tm (Systems) Tj ET Q
+q 0.12 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 130 561 Tm (Linux, Docker, Git, networking, subnetting, VLANs, VoIP, Extreme Networks) Tj ET Q
+q 0.12 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 130 546 Tm (M-Pesa API, Africa's Talking SMS) Tj ET Q
+q 0.07 0.42 0.34 rg BT /F2 11 Tf 1 0 0 1 48 520 Tm (EXPERIENCE) Tj ET Q
+q 0.82 0.86 0.88 RG 0.7 w 48 513 m 547 513 l S Q
+q 0.12 0.16 0.24 rg BT /F2 10 Tf 1 0 0 1 48 500 Tm (Lead Full-Stack Developer  |  Kicks Mtaani) Tj ET Q
+q 0.12 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 48 485 Tm (Architected an e-commerce platform with real-time inventory and automated M-Pesa mobile payments.) Tj ET Q
+q 0.12 0.16 0.24 rg BT /F1 8 Tf 1 0 0 1 48 471 Tm (FastAPI, PostgreSQL, React, M-Pesa) Tj ET Q
+q 0.12 0.16 0.24 rg BT /F2 10 Tf 1 0 0 1 48 445 Tm (Software & Compliance Engineer  |  Ujima Lens) Tj ET Q
+q 0.12 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 48 430 Tm (Built an observability MVP for automated SASRA rate-ceiling checks and counterfactual bias analysis.) Tj ET Q
+q 0.12 0.16 0.24 rg BT /F1 8 Tf 1 0 0 1 48 416 Tm (FastAPI, React, Vite, Tailwind CSS) Tj ET Q
+q 0.12 0.16 0.24 rg BT /F2 10 Tf 1 0 0 1 48 390 Tm (Network & Systems Specialist  |  ICT Regional Infrastructure System) Tj ET Q
+q 0.12 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 48 375 Tm (Deployed enterprise switch configurations, provisioned VoIP, and audited public Wi-Fi at government sites.) Tj ET Q
+q 0.12 0.16 0.24 rg BT /F1 8 Tf 1 0 0 1 48 361 Tm (Linux, Extreme Networks, VoIP, networking) Tj ET Q
+q 0.07 0.42 0.34 rg BT /F2 11 Tf 1 0 0 1 48 333 Tm (SELECTED PROJECT) Tj ET Q
+q 0.82 0.86 0.88 RG 0.7 w 48 326 m 547 326 l S Q
+q 0.12 0.16 0.24 rg BT /F2 10 Tf 1 0 0 1 48 313 Tm (AfyaTech SMS Health Engine  |  AI Strategy & Backend Lead) Tj ET Q
+q 0.12 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 48 298 Tm (Engineered an SMS maternal-health assistant for low-bandwidth settings with real-time intent classification) Tj ET Q
+q 0.12 0.16 0.24 rg BT /F1 9 Tf 1 0 0 1 48 284 Tm (and triage. Technologies: FastAPI, Africa's Talking, Python NLP.) Tj ET Q
+q 0.07 0.42 0.34 rg BT /F2 11 Tf 1 0 0 1 48 251 Tm (EDUCATION) Tj ET Q
+q 0.82 0.86 0.88 RG 0.7 w 48 244 m 547 244 l S Q
+q 0.12 0.16 0.24 rg BT /F2 10 Tf 1 0 0 1 48 231 Tm (B.Sc. Computer Science  |  Undergraduate) Tj ET Q
+q 0.38 0.42 0.48 rg BT /F1 8 Tf 1 0 0 1 48 214 Tm (                                                                   ) Tj ET Q
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000354 00000 n 
+0000000456 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+4545
+%%EOF
