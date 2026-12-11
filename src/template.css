@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=Inter:wght@600&display=swap');
 
 :root{scroll-behavior:smooth;scroll-padding-top:84px;color-scheme:light}
 body{min-width:320px;margin:0;background:#fff;color:#17181b;font-family:'DM Sans',Arial,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
@@ -37,12 +37,13 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .app-shell .hero-subtitle{margin:0;color:var(--ink-soft);font-size:19px;font-weight:500;letter-spacing:-.02em}
 .app-shell .hero-description{max-width:490px;margin:16px 0 0;color:var(--muted);font-size:14px;line-height:1.85}
 .app-shell .hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:11px;margin-top:25px}
-.app-shell .btn{min-height:43px;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:0 17px;border:1px solid var(--line);border-radius:8px;color:var(--ink);font-size:12px;font-weight:600;transition:transform .2s,background .2s,border-color .2s,box-shadow .2s}
+.app-shell .btn{min-height:43px;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:0 17px;border:1px solid var(--line);border-radius:8px;color:var(--ink);font-family:'Inter','DM Sans',Arial,sans-serif;font-size:12px;font-weight:600;letter-spacing:-.01em;transition:transform .2s,background .2s,border-color .2s,box-shadow .2s}
 .app-shell .btn:hover{transform:translateY(-2px)}
-.app-shell .btn-primary{background:var(--accent);border-color:var(--accent);color:#fff;box-shadow:0 5px 14px color-mix(in srgb,var(--accent) 24%,transparent)}
-.app-shell .btn-primary:hover{background:color-mix(in srgb,var(--accent) 88%,#111);color:#fff}
-.app-shell .btn-quiet{background:var(--surface);color:var(--ink-soft)}
-.app-shell .btn-quiet:hover{border-color:var(--accent);color:var(--accent)}
+.app-shell .btn-primary{background:#A78BFA;border-color:#A78BFA;color:#0B0D12;box-shadow:0 5px 14px rgba(167,139,250,.24)}
+.app-shell .btn-primary:hover{background:#9778E8;border-color:#9778E8;color:#0B0D12}
+.app-shell .btn-primary svg{color:#0B0D12}
+.app-shell .btn-quiet{background:#161922;border-color:#2A2F3D;color:#C1C1CA}
+.app-shell .btn-quiet:hover{border-color:#A78BFA;color:#F5F5F7}
 .app-shell .hero-location{display:flex;align-items:center;gap:8px;margin-top:23px;color:var(--muted);font-size:11px}
 .app-shell .hero-location svg{color:var(--accent)}
 .app-shell .hero-location>span{color:#bbb}
